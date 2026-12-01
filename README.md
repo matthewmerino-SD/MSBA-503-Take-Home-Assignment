@@ -6,7 +6,7 @@ This project compares two pretrained deep learning object detectors from compute
 
 Images
 
-The analysis uses 10 photos collected from online sources. The photos are not stored in this repository. To rerun the study, make a folder named images next to the notebook and add 10 to 15 JPG, PNG or WebP photos of everyday scenes with several recognizable objects, such as streets, offices, kitchens, vehicles and rooms with furniture. Include a mix of easy scenes and a few hard ones (crowded, small objects, low light), and avoid landscapes or abstract images, which return almost no detections.
+The analysis uses 10 photos collected from online sources. The photos are not stored in this repository. To rerun the study, make a folder named images next to the notebook and add 10 to 15 JPG, PNG or WebP photos of everyday scenes with several recognizable objects, such as streets, offices, kitchens, vehicles and rooms with furniture. For my run, I included a mix of easy scenes and a few hard ones (crowded, small objects, low light), and avoided landscapes or abstract images, which return almost no detections.
 
 Methods
 
