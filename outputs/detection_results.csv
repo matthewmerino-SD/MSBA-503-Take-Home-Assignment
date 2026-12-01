@@ -1,0 +1,21 @@
+image,model,time_s,n_objects,mean_conf,max_conf,detections
+01_child_toy_rocket.png,YOLO,0.18719787766665755,1,0.6934129595756531,0.6934129595756531,person x1 (max 0.69)
+01_child_toy_rocket.png,Faster R-CNN,7.312670148666655,4,0.7380371391773224,0.9964112639427185,"person x2 (max 1.00), couch x1 (max 0.76), hair drier x1 (max 0.67)"
+02_playroom_pennants.png,YOLO,0.09544410666666181,4,0.6510557979345322,0.8312145471572876,"couch x2 (max 0.83), chair x1 (max 0.73), potted plant x1 (max 0.55)"
+02_playroom_pennants.png,Faster R-CNN,8.47250451133334,14,0.6632297507354191,0.9807577133178711,"book x7 (max 0.72), couch x3 (max 0.98), chair x1 (max 0.90), apple x1 (max 0.57), +2 more labels"
+03_party_food_table.png,YOLO,0.2611145126666467,9,0.7218473752339681,0.863215446472168,"bowl x6 (max 0.86), chair x2 (max 0.78), dining table x1 (max 0.64)"
+03_party_food_table.png,Faster R-CNN,7.610740329000009,38,0.786908673612695,0.9950226545333862,"bowl x14 (max 1.00), carrot x14 (max 0.93), chair x2 (max 0.99), spoon x2 (max 0.98), +4 more labels"
+04_open_office.png,YOLO,0.12414900600001981,5,0.7119289994239807,0.8437038064002991,"person x4 (max 0.84), tv x1 (max 0.64)"
+04_open_office.png,Faster R-CNN,6.926194654333358,24,0.8323360035816828,0.9984580278396606,"person x13 (max 1.00), tv x4 (max 0.99), chair x3 (max 0.90), dining table x2 (max 0.77), +2 more labels"
+05_turbine_hall.png,YOLO,0.11974408466664954,0,,,none
+05_turbine_hall.png,Faster R-CNN,7.567740182333314,6,0.6300121744473776,0.8708523511886597,"train x5 (max 0.87), cup x1 (max 0.65)"
+06_server_room.png,YOLO,0.1572626143333006,1,0.7818125486373901,0.7818125486373901,refrigerator x1 (max 0.78)
+06_server_room.png,Faster R-CNN,5.273021912333339,1,0.9901150465011597,0.9901150465011597,refrigerator x1 (max 0.99)
+07_car_engine_bay.png,YOLO,0.11190653433334319,1,0.7452800273895264,0.7452800273895264,car x1 (max 0.75)
+07_car_engine_bay.png,Faster R-CNN,7.970669098666671,3,0.6810241937637329,0.7896515130996704,"motorcycle x1 (max 0.79), car x1 (max 0.64), bottle x1 (max 0.61)"
+08_city_street.png,YOLO,0.09392758699999604,2,0.7365473508834839,0.74496990442276,person x2 (max 0.74)
+08_city_street.png,Faster R-CNN,8.55640057266667,18,0.7788731985621982,0.999423623085022,"person x17 (max 1.00), bench x1 (max 0.83)"
+09_ski_park_rail.png,YOLO,0.10379562200000692,1,0.6138190031051636,0.6138190031051636,person x1 (max 0.61)
+09_ski_park_rail.png,Faster R-CNN,8.442219809333286,5,0.8977753162384033,0.9933063387870789,person x5 (max 0.99)
+10_steam_train_stadium.png,YOLO,0.12180811033332854,5,0.6307679414749146,0.719558835029602,"car x4 (max 0.72), truck x1 (max 0.61)"
+10_steam_train_stadium.png,Faster R-CNN,7.122166727666657,27,0.8248350068374917,0.991215705871582,"car x20 (max 0.99), traffic light x3 (max 0.73), train x2 (max 0.96), truck x1 (max 0.99), +1 more labels"

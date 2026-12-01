@@ -1,0 +1,3 @@
+Model,Avg time (s),Total objects,Avg objects per image,Avg probability
+YOLO,0.138,29,2.9,0.694
+Faster R-CNN,7.525,140,14.0,0.784

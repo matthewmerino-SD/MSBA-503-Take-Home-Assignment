@@ -1,0 +1,11 @@
+Image,YOLO time (s),YOLO objects,YOLO avg prob,Faster R-CNN time (s),Faster R-CNN objects,Faster R-CNN avg prob,Main objects (most found by any model)
+01_child_toy_rocket,0.187,1,0.69,7.313,4,0.74,"person x2, couch x1, hair drier x1"
+02_playroom_pennants,0.095,4,0.65,8.473,14,0.66,"book x7, couch x3, chair x1, potted plant x1, apple x1"
+03_party_food_table,0.261,9,0.72,7.611,38,0.79,"bowl x14, carrot x14, chair x2, spoon x2, broccoli x2"
+04_open_office,0.124,5,0.71,6.926,24,0.83,"person x13, tv x4, chair x3, dining table x2, cup x1"
+05_turbine_hall,0.12,0,,7.568,6,0.63,"train x5, cup x1"
+06_server_room,0.157,1,0.78,5.273,1,0.99,refrigerator x1
+07_car_engine_bay,0.112,1,0.75,7.971,3,0.68,"car x1, motorcycle x1, bottle x1"
+08_city_street,0.094,2,0.74,8.556,18,0.78,"person x17, bench x1"
+09_ski_park_rail,0.104,1,0.61,8.442,5,0.9,person x5
+10_steam_train_stadium,0.122,5,0.63,7.122,27,0.82,"car x20, traffic light x3, train x2, truck x1, person x1"
