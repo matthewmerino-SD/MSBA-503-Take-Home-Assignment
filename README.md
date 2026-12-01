@@ -2,11 +2,11 @@
 
 Object Detection Comparison: YOLO vs Faster R-CNN
 
-This project compares two pretrained deep learning object detectors from computer vision, YOLO and Faster R-CNN, for my MSBA 503 take-home assignment. Both models find objects in a photo, draw a box around each one and give a category and a probability. The code builds on the detection demonstrations from class, and all results appear when the notebook (MSBA_object_detection_Merino_.ipynb) is run.
+This project compares two pretrained deep learning object detectors from computer vision, YOLO and Faster R-CNN, for my MSBA 503 take-home assignment. Both models find objects in a photo, draw a box around each one and give a category and a probability. The code builds on the detection demonstrations from class, and all results appear when the notebook is run.
 
 Images
 
-The analysis uses 10 photos collected from online sources. The photos are not stored in this repository. To rerun the study, make a folder named images next to the notebook and add 10 to 15 JPG, PNG or WebP photos of everyday scenes with several recognizable objects, such as streets, offices, kitchens, vehicles and rooms with furniture. For my run, I included a mix of easy scenes and a few hard ones (crowded, small objects, low light), and avoided landscapes or abstract images, which return almost no detections.
+The analysis uses 10 photos collected from online sources. The photos are not stored in this repository. To rerun the study, make a folder named images next to the notebook and add 10 to 15 JPG, PNG or WebP photos of everyday scenes with several recognizable objects, such as streets, offices, kitchens, vehicles and rooms with furniture. For my run, I included a mix of easy pictures and a few hard ones, and avoided landscapes or abstract images, which return almost no detections.
 
 Methods
 
